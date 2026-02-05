@@ -13,7 +13,7 @@ class _LoginPageState extends State<LoginPage> {
 
   final _formKey = GlobalKey<FormState>();
 
-  moveToHome(BuildContext) async {
+  Future<void> moveToHome(BuildContext) async {
     if (_formKey.currentState?.validate() ?? false) {
       {
         setState(() {

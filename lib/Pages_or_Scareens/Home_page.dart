@@ -1,3 +1,4 @@
+import 'package:creating_first_project_alhamdulillah/widgets/drawer.dart';
 import 'package:flutter/material.dart';
 
 class HomePage extends StatelessWidget {
@@ -24,7 +25,7 @@ class HomePage extends StatelessWidget {
       body: Center(
         child: Text("Wellcome to $num1 days  flutter by $name, brokey 62 "),
       ),
-      drawer: Drawer(),
+      drawer: MyDrawer(),
     );
   }
 }
