@@ -1,4 +1,6 @@
+import 'package:creating_first_project_alhamdulillah/models/catlog.dart';
 import 'package:creating_first_project_alhamdulillah/widgets/drawer.dart';
+import 'package:creating_first_project_alhamdulillah/widgets/item_widget.dart';
 import 'package:flutter/material.dart';
 
 class HomePage extends StatelessWidget {
@@ -8,11 +10,16 @@ class HomePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final dumyList = List.generate(20, (index) => CatalogModel.items[0]);
     return Scaffold(
       appBar: AppBar(title: Text("Catalog App")),
-      body: Center(
-        child: Container(
-          child: Text("Wellcome to $num1 days  flutter by $name, brokey 62 "),
+      body: Padding(
+        padding: const EdgeInsets.all(16.0),
+        child: ListView.builder(
+          itemCount: dumyList.length,
+          itemBuilder: (context, index) {
+            return ItemWidget(item: dumyList[index]);
+          },
         ),
       ),
       drawer: MyDrawer(),
