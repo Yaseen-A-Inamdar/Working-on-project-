@@ -9,7 +9,7 @@ class ItemWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Card(
-      color: Colors.amberAccent,
+      // color: Colors.amberAccent,
       child: ListTile(
         onTap: () {
           print("${item.name} presed");

@@ -24,25 +24,30 @@ class _HomePageState extends State<HomePage> {
   }
 
   Future<void> loadData() async {
+    await Future.delayed(Duration(seconds: 4));
     final catlogJson = await rootBundle.loadString("assets/files/catalog.json");
     final decodedData = jsonDecode(catlogJson);
-    var productsData = decodedData["proudcts"];
-    print(productsData);
+    var productsData = decodedData["products"];
+    CatalogModel.items = List.from(
+      productsData,
+    ).map<Item>((item) => Item.fromMap(item)).toList();
+    setState(() {});
   }
 
   @override
   Widget build(BuildContext context) {
-    final dumyList = List.generate(20, (index) => CatalogModel.items[0]);
     return Scaffold(
       appBar: AppBar(title: Text("Catalog App")),
       body: Padding(
         padding: const EdgeInsets.all(16.0),
-        child: ListView.builder(
-          itemCount: dumyList.length,
-          itemBuilder: (context, index) {
-            return ItemWidget(item: dumyList[index]);
-          },
-        ),
+        child: (CatalogModel.items != null && CatalogModel.items.isNotEmpty)
+            ? ListView.builder(
+                itemCount: CatalogModel.items.length,
+                itemBuilder: (context, index) {
+                  return ItemWidget(item: CatalogModel.items[index]);
+                },
+              )
+            : Center(child: CircularProgressIndicator()),
       ),
       drawer: MyDrawer(),
     );

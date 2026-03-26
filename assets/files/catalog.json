@@ -25,20 +25,20 @@
       "image": "https://m.media-amazon.com/images/I/81Os1SDWpcL._SX679_.jpg"
     },
     {
-      "id": "Mobile104",
-      "name": "Google Pixel 8 Pro",
-      "desc": "Google AI camera phone with clean Android experience",
-      "price": 999,
-      "color": "#00695C",
-      "image": "https://m.media-amazon.com/images/I/71r7c4mJzXL._SX679_.jpg"
-    },
-    {
       "id": "Mobile105",
       "name": "Xiaomi 13 Pro",
       "desc": "Leica camera phone with premium design and strong battery",
       "price": 899,
       "color": "#2E7D32",
-      "image": "https://m.media-amazon.com/images/I/61RvCwjI7dL._SX679_.jpg"
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+    },
+    {
+      "id": "Laptop102",
+      "name": "HP Pavilion 15",
+      "desc": "HP laptop with 16GB RAM",
+      "price": 5000,
+      "color": "#000000",
+      "image": "https://m.media-amazon.com/images/I/71TPda7cwUL._SX679_.jpg"
     },
     {
       "id": "Mobile106",
@@ -49,20 +49,20 @@
       "image": "https://m.media-amazon.com/images/I/61uA2UVnYWL._SX679_.jpg"
     },
     {
-      "id": "Mobile107",
+      "id": "Mobile106",
       "name": "Vivo X90 Pro",
-      "desc": "Premium camera phone with Zeiss lens and flagship display",
-      "price": 799,
-      "color": "#880E4F",
-      "image": "https://m.media-amazon.com/images/I/61yB3oD3mYL._SX679_.jpg"
+      "desc": "Flagship smartphone with ZEISS camera system and powerful Dimensity processor",
+      "price": 999,
+      "color": "#6A1B9A",
+      "image": "https://rukminim1.flixcart.com/image/1600/2140/xif0q/mobile/1/m/r/x90-pro-v2219-vivo-original-imagzzrqg2zbjfas.jpeg?q=60"
     },
     {
-      "id": "Mobile108",
+      "id": "Mobile107",
       "name": "Nothing Phone (2)",
-      "desc": "Unique design phone with glyph interface and smooth UI",
-      "price": 699,
-      "color": "#212121",
-      "image": "https://m.media-amazon.com/images/I/71kL5b6d2BL._SX679_.jpg"
+      "desc": "Unique smartphone with Glyph interface and clean Android experience",
+      "price": 799,
+      "color": "#37474F",
+      "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97"
     }
   ]
 }
